@@ -1,0 +1,6 @@
+{
+  "name": "Mexicain Food 39",
+  "description": "منيو رقمي بـ QR للطلب داخل مطعم Mexicain Food 39 — تصميم عصري بأسلوب Reels وإدارة فورية للطلبات.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
